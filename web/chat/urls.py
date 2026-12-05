@@ -1,9 +1,13 @@
 from django.urls import path
 
-from .views import ChatTokenView
+from . import views
 
 app_name = "chat"
 
 urlpatterns = [
-    path("token/", ChatTokenView.as_view(), name="chat-token"),
+    path("token/", views.ChatTokenView.as_view(), name="chat-token"),
+    path("dm/", views.DMChannelView.as_view(), name="chat-dm"),
+    path("groups/", views.GroupChannelView.as_view(), name="chat-groups"),
+    path("channels/", views.MyChannelsView.as_view(), name="chat-channels"),
+    path("filiere/", views.FiliereChannelView.as_view(), name="chat-filiere"),
 ]
