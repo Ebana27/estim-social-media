@@ -1,0 +1,59 @@
+# ===== Secrets / variables d'environnement =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ===== Python / Django (web/) =====
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.log
+db.sqlite3
+db.sqlite3-journal
+/media/
+/staticfiles/
+local_settings.py
+
+# ===== React Native / Expo (mobile/) =====
+node_modules/
+.expo/
+.expo-shared/
+dist/
+web-build/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.metro-health-check*
+*.tsbuildinfo
+
+# Dossiers natifs générés par `expo prebuild` (retirez ces lignes si vous les versionnez)
+/mobile/android/
+/mobile/ios/
+
+# Builds et certificats
+*.apk
+*.aab
+*.ipa
+*.keystore
+*.jks
+*.p8
+*.p12
+*.mobileprovision
+
+# ===== IDE / OS =====
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
